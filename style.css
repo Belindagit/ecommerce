@@ -1,20 +1,27 @@
-body {
-    display: block;
-    background-color: rgb(216, 212, 212);
-    font-family: "Poppins", sans-serif;
-    font-weight: 500;
-    font-style: normal;
+* {
     margin: 0;
+    box-sizing: border-box;
+
+
+}
+
+body {
+    /* background-color: #e2f3fc; */
+    font-family: "Poppins", sans-serif;
+    background-color:rgb(243, 220, 158) ;
 }
 
 header {
     background-color: white;
-    font-size: 60px;
+    padding: 15px 10px 3px;
+    font-size: 18px;
 
 }
 
 .logo {
-    width: 500px;
+    display: flex;
+    align-items: center;
+    width: 150px;
 }
 
 nav {
@@ -31,64 +38,210 @@ nav ul {
 }
 
 nav a {
+    padding: 6px;
+    border-radius: 50px;
     text-decoration: none;
     color: grey;
-    
+
 
 }
 
-nav ul a:hover{
-    width: 700px;
-    background-color: #51118c;
-    color: white;
-border-radius: 50px;
-    transition: all 0.3s ease-in-out
+nav ul a:hover {
+    background-color: rgb(243, 220, 158);
+    color: black;
+    transition: all 0.3s ease-in-out;
+
 }
 
-nav div{
+nav div {
     display: flex;
     align-items: center;
     gap: 20px;
 }
 
+.panier:hover {
+    background-color: #e2f3fc;
+    color: black;
+    transition: all 0.3s ease-in-out;
+}
+
 .photo-de-profil {
-    width: 200px;
-    height: 200px;
+    width: 60px;
+    height: 60px;
     border-radius: 100%;
     border: 4px solid black;
     object-fit: cover;
 
 }
 
-main{
+.hero{
     display: flex;
-    justify-content: center;
     flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align:center;
+    gap: 10px;
+    width: 100%;
+    height: 40vh;
+    background-image: url(https://felixcooper.com/wp-content/uploads/2021/03/KaVZCm.gif);
+    background-size: cover;
+    background-position: center;
 }
 
-h1{
-    text-align: center;
-    font-style: italic;
-    font-size: 100px;
+.hero-boutons{
+    display: flex;
+    gap: 14px;
 }
-section{
+
+.hero-boutons a{
+    text-decoration: none;
+    text-align: center;
+}
+
+
+.bouton1{
+    color: rgb(243, 220, 158);
+    background-color: black;
+    width: 130px;
+    height: 25px;
+    border-radius: 10px;
+    border: 1px solid rgb(243, 220, 158);
+}
+
+.bouton1:hover{
+    background-color: rgba(241, 239, 239, 0.676);
+    color: black;
+}
+
+.bouton2{
+    color: rgb(243, 220, 158);
+    background-color: none;
+    border: 1px solid rgb(243, 220, 158);
+     width: 120px;
+    height: 25px;
+    border-radius: 10px;
+}
+
+.bouton2:hover{
+    background-color: rgba(243, 220, 158, 0.676);
+    color: rgb(252, 251, 251);
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+h1 {
+    text-align: center;
+    color:rgb(243, 220, 158) ;
+    background-color: black;
+    font-style: italic;
+    font-size: 30px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+h2{
+    color: white;
+}
+
+section {
     width: 100vw;
-    height: 100vh;
+    height: 60vh;
     display: flex;
     justify-content: space-around;
     gap: 10px;
 
 }
 
-article{
+article {
     display: flex;
-    background-color: white;
+    background-color: rgb(255, 253, 253);
     width: 20vw;
     height: 50vh;
     flex-direction: column;
+    justify-content: space-between;
+    border-radius: 24px;
+    border: 1px solid rgb(224, 222, 222);
+    transition: transform 0.3s ease-in-out;
+    
 }
 
-article img{
-    width: 90%;
+article:hover{
+    transform: scale(1.05);
 }
 
+.dimension-img{
+    height: 50%;
+    object-fit: contain;
+    border: 4px solid rgb(87, 87, 87);
+  /*   border: 4px solid black; */
+    border-radius: 24px 24px 0px 0px;
+}
+
+.description-article{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding: 10px 10px 20px;
+    gap: 20px;
+    height: 50%;
+
+}
+
+.titre-article{
+    display: flex;
+    justify-content: space-between;
+    height: 20vh;
+}
+
+span{
+    color: rgb(243, 220, 158);
+}
+
+h4{
+    color: grey;
+    font-style: italic;
+}
+
+p{
+    height: 40vh;
+}
+
+button{
+    width: 100%;
+    height:30px;
+    background-color: #c9e0ec;
+    font-family: inherit;
+    border: none;
+    border-radius: 8px;
+    color: rgb(81, 80, 80);
+}
+
+button:hover{
+background-color: rgb(243, 220, 158);
+}
+
+footer{
+    background-color: white;
+    padding: 20px;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: grey;
+}
+
+footer ul{
+    display: flex;
+    list-style: none;
+    gap:30px;
+    padding: 0;
+}
+
+footer ul a{
+    text-decoration: none;
+    color: grey;
+}
